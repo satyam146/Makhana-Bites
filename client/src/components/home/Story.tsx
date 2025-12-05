@@ -1,10 +1,11 @@
 import { motion } from "framer-motion";
 
-import harvestingLotus from "@assets/download_1764922432426.jpg";
-import makhanaSeeds from "@assets/download_1764922444529.jpg";
-import farmersCarrying from "@assets/images_1764922467714.jpg";
-import farmerInWater from "@assets/images_1764922485099.jpg";
-import makhanaInBowl from "@assets/images_1764922497744.jpg";
+import harvestingLotus from "@assets/1718795813makhana-harvesrtwebp_1764923452166.webp";
+import farmersCarrying from "@assets/MAKHAN-1-768x512_1764923460037.jpeg";
+import makhanaSeeds from "@assets/download_1764923434631.jfif";
+import farmerInWater from "@assets/images_1764923456040.jfif";
+import makhanaProcess1 from "@assets/Makhana-1-2025-09-d5b1c06ae1c6d139fa3195aecfe8137d_1764923463360.avif";
+import makhanaProcess2 from "@assets/Makhana-3-2025-09-f7d65b687b24a31e4faddf8be1f915d4_1764923466951.avif";
 
 const storySteps = [
   {
@@ -78,22 +79,27 @@ export function Story() {
           ))}
         </div>
 
-        {/* Final CTA with bowl image */}
+        {/* Process images showcase */}
         <motion.div
           initial={{ opacity: 0, scale: 0.95 }}
           whileInView={{ opacity: 1, scale: 1 }}
           viewport={{ once: true }}
-          className="mt-24 text-center"
+          className="mt-24"
         >
-          <div className="max-w-md mx-auto mb-8">
+          <h3 className="font-serif text-3xl mb-8 text-center">The Art of Makhana Processing</h3>
+          <div className="grid md:grid-cols-2 gap-8">
             <img 
-              src={makhanaInBowl} 
-              alt="Bowl of fresh makhana"
-              className="w-full h-64 object-cover rounded-full shadow-2xl mx-auto"
+              src={makhanaProcess1} 
+              alt="Makhana processing step 1"
+              className="w-full h-64 object-cover rounded-2xl shadow-lg"
+            />
+            <img 
+              src={makhanaProcess2} 
+              alt="Makhana processing step 2"
+              className="w-full h-64 object-cover rounded-2xl shadow-lg"
             />
           </div>
-          <h3 className="font-serif text-3xl mb-4">The Result: Pure, Crunchy Goodness</h3>
-          <p className="text-muted-foreground max-w-xl mx-auto">
+          <p className="text-muted-foreground max-w-2xl mx-auto text-center mt-8">
             Each ShaMa makhana puff carries the essence of Bihar's wetlands — naturally roasted, 
             preservative-free, and packed with protein, antioxidants, and essential minerals.
           </p>

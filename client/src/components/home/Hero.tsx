@@ -1,6 +1,6 @@
 import { motion } from "framer-motion";
 import { Button } from "@/components/ui/button";
-import heroImage from "@assets/download_1764922432426.jpg";
+import heroImage from "@assets/1718795813makhana-harvesrtwebp_1764923452166.webp";
 import brandLogo from "@assets/jpeg_(2)_1764922396199.jfif";
 
 export function Hero() {
