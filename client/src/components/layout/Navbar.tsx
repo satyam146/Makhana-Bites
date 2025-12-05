@@ -18,7 +18,7 @@ export function Navbar() {
       <div className="container mx-auto flex h-16 items-center justify-between px-4">
         <div className="flex items-center gap-2">
           <Link href="/">
-            <a className="font-serif text-2xl font-bold tracking-tight text-primary">Makhana Co.</a>
+            <a className="font-serif text-2xl font-bold tracking-tight text-primary" data-testid="link-home">ShaMa</a>
           </Link>
         </div>
 
