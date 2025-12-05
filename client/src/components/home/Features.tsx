@@ -1,5 +1,5 @@
 import { motion } from "framer-motion";
-import featureImage from "@assets/generated_images/floating_makhana_with_spices.png";
+import makhanaImage from "@assets/images_1764922497744.jpg";
 import { Leaf, Heart, Zap, Wheat } from "lucide-react";
 
 const features = [
@@ -38,7 +38,7 @@ export function Features() {
             className="order-2 lg:order-1"
           >
             <h2 className="font-serif text-4xl md:text-5xl mb-8 leading-tight">
-              Why Switch to <br/> <span className="text-primary">Makhana?</span>
+              Why Choose <br/> <span className="text-primary">ShaMa?</span>
             </h2>
             <p className="text-lg text-muted-foreground mb-12 leading-relaxed">
               Often called "God's Food," Fox Nuts have been used in Ayurveda for centuries. 
@@ -72,9 +72,9 @@ export function Features() {
           >
              <div className="absolute inset-0 bg-accent/5 rounded-full blur-3xl -z-10 transform scale-90" />
              <img 
-               src={featureImage} 
-               alt="Floating makhana ingredients" 
-               className="w-full h-auto object-contain drop-shadow-2xl hover:scale-105 transition-transform duration-700"
+               src={makhanaImage} 
+               alt="Fresh roasted makhana in bowl" 
+               className="w-full h-auto object-cover rounded-3xl shadow-2xl hover:scale-105 transition-transform duration-700"
              />
           </motion.div>
 

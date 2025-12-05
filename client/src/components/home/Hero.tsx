@@ -1,6 +1,7 @@
 import { motion } from "framer-motion";
 import { Button } from "@/components/ui/button";
-import heroImage from "@assets/generated_images/bowl_of_roasted_makhana_on_wooden_table.png";
+import heroImage from "@assets/download_1764922432426.jpg";
+import brandLogo from "@assets/jpeg_(2)_1764922396199.jfif";
 
 export function Hero() {
   return (
@@ -25,13 +26,13 @@ export function Hero() {
           </h1>
           
           <p className="text-lg md:text-xl text-muted-foreground max-w-md leading-relaxed">
-            Ancient superfood meets modern gourmet flavors. 
-            Protein-rich, gluten-free fox nuts roasted to perfection.
+            Ancient superfood meets modern wellness. 
+            Protein-rich, gluten-free fox nuts roasted to perfection by ShaMa.
           </p>
           
           <div className="flex flex-wrap gap-4">
             <Button size="lg" className="rounded-full px-8 text-base h-14">
-              Shop Collection
+              Shop Now
             </Button>
             <Button variant="outline" size="lg" className="rounded-full px-8 text-base h-14 border-primary/20 hover:bg-primary/5 text-primary">
               Our Story
@@ -63,7 +64,7 @@ export function Hero() {
           <div className="relative z-10 rounded-2xl overflow-hidden shadow-2xl">
              <img 
                src={heroImage} 
-               alt="Bowl of roasted makhana" 
+               alt="Makhana harvesting in Bihar wetlands" 
                className="w-full h-auto object-cover aspect-[4/5] md:aspect-square"
              />
           </div>
@@ -72,11 +73,9 @@ export function Hero() {
           <motion.div 
             animate={{ y: [0, -10, 0] }}
             transition={{ repeat: Infinity, duration: 4, ease: "easeInOut" }}
-            className="absolute -bottom-8 -left-8 bg-white p-6 rounded-xl shadow-lg z-20 max-w-[200px]"
+            className="absolute -bottom-8 -left-8 bg-white p-4 rounded-xl shadow-lg z-20"
           >
-            <p className="font-serif text-lg font-medium mb-1">"Best snack ever!"</p>
-            <div className="flex text-accent mb-2">★★★★★</div>
-            <p className="text-xs text-muted-foreground">— Sarah J., Verified Buyer</p>
+            <img src={brandLogo} alt="ShaMa Logo" className="h-16 w-auto rounded-lg" />
           </motion.div>
         </motion.div>
       </div>
