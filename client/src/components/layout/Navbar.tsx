@@ -10,7 +10,7 @@ export function Navbar() {
 
   const links = [
     { href: "#products", label: "Our Product" },
-    { href: "#benefits", label: "Health Benefits" },
+    { href: "#benefits", label: "Why Makhana" },
     { href: "#story", label: "Our Story" },
   ];
 

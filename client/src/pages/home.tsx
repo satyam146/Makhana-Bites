@@ -2,7 +2,7 @@ import { Navbar } from "@/components/layout/Navbar";
 import { Footer } from "@/components/layout/Footer";
 import { Hero } from "@/components/home/Hero";
 import { Products } from "@/components/home/Products";
-import { Features } from "@/components/home/Features";
+import { Benefits } from "@/components/home/Benefits";
 import { Story } from "@/components/home/Story";
 
 export default function Home() {
@@ -12,7 +12,7 @@ export default function Home() {
       <main className="flex-grow">
         <Hero />
         <Products />
-        <Features />
+        <Benefits />
         <Story />
         
         {/* Newsletter / CTA Section */}
